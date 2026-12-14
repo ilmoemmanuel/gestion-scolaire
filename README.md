@@ -4,7 +4,7 @@ Application web de gestion scolaire dans le cadre du cours LOG3550.
 Cette application consiste en la gestion des eleves d'une etablissement scolaire
 
 
-**Membres de l'équipe :** ILMO Emmanuel, Amazan Wilby
+**Membres de l'équipe :** ILMO Emmanuel, Amazan Wilby, Bernard Ismael
 
 Fonctionnalites
 Connexion (JWT) · tableau de bord · CRUD classes, élèves, matières · saisie des notes (sur 100) · relevé de notes avec moyenne pondérée
